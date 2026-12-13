@@ -1,0 +1,35 @@
+:root {
+  --md-primary-fg-color: #3f51b5;
+  --md-accent-fg-color: #ff4081;
+}
+
+/* Tableaux plus lisibles sur les pages de détection */
+.md-typeset table:not([class]) {
+  font-size: 0.75rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-default-fg-color--lightest);
+}
+
+/* Badges de sévérité */
+.badge {
+  border-radius: 0.25rem;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #fff;
+}
+.badge-critical { background: #b71c1c; }
+.badge-high     { background: #d84315; }
+.badge-medium   { background: #ef6c00; }
+.badge-low      { background: #2e7d32; }
+.badge-info     { background: #1565c0; }
+
+/* Encadré « scope » en tête de writeup */
+.scope {
+  border-left: 4px solid var(--md-accent-fg-color);
+  padding: 0.5rem 1rem;
+  background: var(--md-code-bg-color);
+  font-size: 0.8rem;
+}

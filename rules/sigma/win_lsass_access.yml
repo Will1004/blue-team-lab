@@ -1,0 +1,37 @@
+title: Suspicious Access to LSASS Memory
+id: 7a2c4e10-3b5d-4f8a-9c61-1d2e3f4a5b6c
+status: experimental
+description: Detects processes opening the memory of lsass.exe with access rights used by credential dumping tools.
+references:
+  - https://attack.mitre.org/techniques/T1003/001/
+  - https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+author: Wilfrid Agbassikakou
+date: 2026/12/14
+modified: 2026/12/14
+tags:
+  - attack.credential_access
+  - attack.t1003.001
+logsource:
+  category: process_access
+  product: windows
+detection:
+  selection_target:
+    TargetImage|endswith: '\lsass.exe'
+  selection_rights:
+    GrantedAccess:
+      - '0x1010'
+      - '0x1410'
+      - '0x143a'
+      - '0x1fffff'
+  filter_known_tools:
+    SourceImage|endswith:
+      - '\taskmgr.exe'
+      - '\procexp.exe'
+      - '\procexp64.exe'
+      - '\wmiprvse.exe'
+  condition: selection_target and selection_rights and not filter_known_tools
+falsepositives:
+  - Endpoint protection agents scanning process memory
+  - Backup or monitoring software reading process state
+  - Legitimate debugging sessions by administrators
+level: high

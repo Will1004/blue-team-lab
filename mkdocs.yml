@@ -1,0 +1,103 @@
+site_name: Blue Team Lab
+site_description: Détection, durcissement, réponse à incident et retours de terrain — par Wilfrid Agbassikakou.
+site_author: Wilfrid Agbassikakou
+site_url: https://will1004.github.io/blue-team-lab/
+repo_url: https://github.com/Will1004/blue-team-lab
+repo_name: Will1004/blue-team-lab
+edit_uri: edit/main/docs/
+copyright: Contenu sous licence CC BY-SA 4.0 — code sous licence MIT
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  features:
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Passer au thème sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Passer au thème clair
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang:
+        - fr
+        - en
+  - tags
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: fr
+          name: Français
+          default: true
+          build: true
+          site_name: Blue Team Lab — FR
+        - locale: en
+          name: English
+          build: true
+          site_name: Blue Team Lab — EN
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Accueil: index.md
+  - Détections: detections/index.md
+  - Détections — LSASS: detections/lsass-access.md
+  - Durcissement: hardening/index.md
+  - Durcissement — Windows: hardening/windows-baseline.md
+  - Writeups: writeups/index.md
+  - Writeup — PCAP Shark1: writeups/cylab-shark1.md
+  - Notes & cheatsheets: notes/index.md
+  - Cheatsheet — Triage IR: notes/ir-triage.md
+  - Veille & IOCs: threat-intel/index.md
+  - Format IOC: threat-intel/ioc-format.md
+  - À propos: about.md
