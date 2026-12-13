@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/about/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/about/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/detections/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/detections/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/detections/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/detections/lsass-access/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/detections/lsass-access/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/detections/lsass-access/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/hardening/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/hardening/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/hardening/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/hardening/windows-baseline/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/hardening/windows-baseline/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/hardening/windows-baseline/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/notes/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/notes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/notes/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/notes/ir-triage/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/notes/ir-triage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/notes/ir-triage/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/threat-intel/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/threat-intel/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/threat-intel/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/threat-intel/ioc-format/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/threat-intel/ioc-format/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/threat-intel/ioc-format/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/writeups/cylab-shark1/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/writeups/cylab-shark1/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/writeups/cylab-shark1/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/writeups/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/writeups/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/writeups/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/about/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/about/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/about/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/detections/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/detections/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/detections/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/detections/lsass-access/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/detections/lsass-access/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/detections/lsass-access/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/hardening/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/hardening/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/hardening/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/hardening/windows-baseline/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/hardening/windows-baseline/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/hardening/windows-baseline/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/notes/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/notes/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/notes/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/notes/ir-triage/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/notes/ir-triage/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/notes/ir-triage/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/threat-intel/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/threat-intel/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/threat-intel/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/threat-intel/ioc-format/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/threat-intel/ioc-format/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/threat-intel/ioc-format/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/writeups/cylab-shark1/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/writeups/cylab-shark1/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/writeups/cylab-shark1/"/>
+    </url>
+    <url>
+        <loc>https://will1004.github.io/blue-team-lab/en/writeups/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://will1004.github.io/blue-team-lab/en/writeups/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://will1004.github.io/blue-team-lab/writeups/"/>
+    </url>
+</urlset>
